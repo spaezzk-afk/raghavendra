@@ -1,0 +1,61 @@
+.page-shell{background:#e9e0d3;min-height:100vh}
+.page-top{background:var(--charcoal);height:96px;position:relative}
+.nav-admin{color:var(--gold)!important}
+.soft-note{color:#6b6158;font:12px/1.7 'DM Mono',monospace;margin:30px 0}
+.terracotta-button:disabled{background:#b9a99c;cursor:not-allowed;transform:none}
+.form-error{background:rgba(200,109,78,.12);border-left:2px solid var(--terracotta);color:#8a3d24;font-size:13px;margin:0 0 22px;padding:12px 14px}
+.field-error{color:#a6492c;font:normal 11px Manrope;text-transform:none}
+.booking-grid input.invalid{border-color:var(--terracotta)}
+.booking-grid input.readonly{color:#6b6158}
+.taken-dates{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:10px 'DM Mono',monospace;text-transform:uppercase}
+.taken-dates span{color:#6b6158;margin-right:6px}
+.taken-dates i{background:#e6dccd;font-style:normal;padding:6px 9px;text-transform:none;color:#5a4f46}
+.taken-dates i.free{background:rgba(125,155,112,.18);color:#4c6a40}
+.summary-actions,.confirm-actions,.form-actions{align-items:center;display:flex;gap:22px}
+.confirm-actions{justify-content:center}
+.booking-list{display:flex;flex-direction:column;gap:14px;margin-top:40px}
+.booking-list .dashboard-card{margin-top:0}
+.dash-event span{display:inline-flex;align-items:center;margin-right:16px}
+.dash-email{display:block!important;margin-top:6px}
+.status-pending{background:rgba(209,170,93,.2);color:#e8c77b}.status-pending i{background:var(--gold)}
+.status-rejected,.status-cancelled{background:rgba(255,255,255,.08);color:#c9c1b8}.status-rejected i,.status-cancelled i{background:#a79f96}
+.row-actions{display:flex;gap:10px;align-items:center}
+.dashboard-card .under-link{color:var(--cream);font-size:11px}
+.mini-btn{background:transparent;border:1px solid rgba(247,242,233,.35);color:var(--cream);font:11px 'DM Mono',monospace;padding:9px 13px;transition:background .25s,color .25s}
+.mini-btn:hover{background:var(--cream);color:var(--charcoal)}
+.mini-btn.ok{background:var(--terracotta);border-color:var(--terracotta)}
+.admin-body{margin-top:45px}
+.stat-row{display:grid;gap:14px;grid-template-columns:repeat(5,1fr);margin-bottom:30px}
+.stat{background:var(--cream);padding:20px}
+.stat strong{display:block;font:400 38px 'Playfair Display',serif}
+.stat span{color:#6b6158;font:10px 'DM Mono',monospace;text-transform:uppercase}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px}
+.filter-row.tabs{margin-bottom:30px}
+.chip{background:transparent;border:1px solid #bdb2a5;color:var(--ink);font:11px 'DM Mono',monospace;padding:9px 15px;text-transform:capitalize;transition:background .25s,color .25s}
+.chip.active,.chip:hover{background:var(--charcoal);border-color:var(--charcoal);color:var(--cream)}
+.hall-form{background:var(--cream);padding:30px;margin-bottom:20px}
+.admin-hall-list{display:flex;flex-direction:column;gap:12px;margin-top:30px}
+.admin-hall{align-items:center;background:var(--charcoal);color:var(--cream);display:flex;gap:20px;padding:14px}
+.admin-hall img,.img-placeholder{height:70px;object-fit:cover;width:100px;background:#2a2a2e}
+.admin-hall>div:nth-child(2){flex:1}
+.admin-hall h3{font:400 22px 'Playfair Display',serif;margin:0 0 6px}
+.admin-hall p{color:#b6ada2;font-size:12px;margin:0}
+.user-table{display:flex;flex-direction:column;gap:10px}
+.user-row{align-items:center;background:var(--cream);display:flex;justify-content:space-between;padding:16px 20px;gap:12px}
+.user-row div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.user-row span{color:#6b6158;font-size:12px;overflow-wrap:anywhere}
+.user-row select{background:transparent;border:1px solid #bdb2a5;padding:8px}
+.auth-hint{color:#c9c1b8;font-size:13px;line-height:1.7;max-width:400px;margin:0 0 22px}
+@media(max-width:600px){
+.page-top{height:84px}
+.stat-row{grid-template-columns:1fr 1fr}
+.booking-row{position:relative}
+.row-actions{grid-column:1/-1;flex-wrap:wrap}
+.dash-event span{display:flex;margin:4px 0}
+.summary-actions{flex-direction:row-reverse;justify-content:space-between;margin-top:22px}
+.summary-actions .terracotta-button{margin-top:0!important;width:auto!important}
+.confirm-actions{flex-direction:column}
+.admin-hall{flex-wrap:wrap}
+.admin-hall .row-actions{width:100%}
+.hall-form{padding:22px}
+}
